@@ -1,0 +1,4 @@
+uvicorn main:app --reload 
+pip install -r requirements.txt
+.\venv\Scripts\activate  
+python -m venv venv           
