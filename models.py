@@ -9,3 +9,13 @@ class ProdutoDB(Base):
     nome = Column(String(100), nullable=False)
     preco = Column(Float, nullable=False)
     quantidade = Column(Integer, nullable=False)
+
+
+class RoupaDB(Base):
+    __tablename__ = 'roupas'
+
+    id = Column(Integer, primary_key=True, index=True)
+    nome = Column(String(100), nullable=False)
+    marca = Column(String(100), nullable=False)
+    caimento = Column(String(100), nullable=False)
+    tamanho = Column(String(10), nullable=False)
