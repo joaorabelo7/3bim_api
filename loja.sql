@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Tempo de geração: 05/08/2026 às 22:42
+-- Tempo de geração: 19/08/2026 às 22:53
 -- Versão do servidor: 10.4.32-MariaDB
 -- Versão do PHP: 8.2.12
 
@@ -39,8 +39,29 @@ CREATE TABLE `produtos` (
 --
 
 INSERT INTO `produtos` (`id`, `nome`, `preco`, `quantidade`) VALUES
-(1, 'TN Atlanta Max Batch', 250, 0),
+(1, 'Asics Gel NYC', 100, 3),
 (2, 'TN Atlanta Max Batch', 250, 0);
+
+-- --------------------------------------------------------
+
+--
+-- Estrutura para tabela `roupas`
+--
+
+CREATE TABLE `roupas` (
+  `id` int(11) NOT NULL,
+  `nome` varchar(100) NOT NULL,
+  `marca` varchar(100) NOT NULL,
+  `caimento` varchar(100) NOT NULL,
+  `tamanho` varchar(10) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Despejando dados para a tabela `roupas`
+--
+
+INSERT INTO `roupas` (`id`, `nome`, `marca`, `caimento`, `tamanho`) VALUES
+(2, 'string', 'string', 'string', 'string');
 
 --
 -- Índices para tabelas despejadas
@@ -54,6 +75,13 @@ ALTER TABLE `produtos`
   ADD KEY `ix_produtos_id` (`id`);
 
 --
+-- Índices de tabela `roupas`
+--
+ALTER TABLE `roupas`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `ix_roupas_id` (`id`);
+
+--
 -- AUTO_INCREMENT para tabelas despejadas
 --
 
@@ -61,6 +89,12 @@ ALTER TABLE `produtos`
 -- AUTO_INCREMENT de tabela `produtos`
 --
 ALTER TABLE `produtos`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+--
+-- AUTO_INCREMENT de tabela `roupas`
+--
+ALTER TABLE `roupas`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 COMMIT;
 
