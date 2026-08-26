@@ -8,3 +8,9 @@ __pycahce__/
 
 # Arquivos de ambiente
 .env
+
+# .gitignore
+htmlcov/
+.coverage
+relatorio.html
+resultado.xml
