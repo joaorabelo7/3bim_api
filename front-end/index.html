@@ -22,5 +22,18 @@
       })
       .catch(erro => console.error('Erro ao buscar produtos:', erro));
   </script>
+  <script>
+    fetch('http://127.0.0.1:8000/roupas')
+      .then(resposta => resposta.json())
+      .then(produtos => {
+        const lista = document.getElementById('lista-roupas');
+        produtos.forEach(roupa => {
+          const item = document.createElement('li');
+          item.textContent = `${roupa.nome} - R$ ${roupa.preco} (qtd: ${roupa.quantidade})`;
+          lista.appendChild(item);
+        });
+      })
+      .catch(erro => console.error('Erro ao buscar roupas:', erro));
+  </script>
 </body>
 </html>
